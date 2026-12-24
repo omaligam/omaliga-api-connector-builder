@@ -1,0 +1,15 @@
+# omaliga-api-connector-builder
+
+Skill para Claude Code.
+
+## Instalación
+
+```bash
+git clone https://github.com/omaligam/omaliga-api-connector-builder ~/.claude/skills/omaliga-api-connector-builder
+```
+
+## Origen y licencia
+
+Basada en la skill `api-connector-builder` de https://github.com/affaan-m/ECC. Cambios: nuevo nombre en `SKILL.md` y este README.
+
+Licencia: MIT. Ver el archivo de licencia.
